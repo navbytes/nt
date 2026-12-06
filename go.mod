@@ -1,18 +1,18 @@
 module github.com/navbytes/nt
 
-go 1.25.13
+go 1.26.0
 
 require (
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/atotto/clipboard v0.1.4
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/glamour v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/glamour v1.0.1
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/muesli/termenv v0.16.0
-	github.com/yuin/goldmark v1.8.2
-	golang.org/x/sys v0.46.0
+	github.com/yuin/goldmark v1.8.7
+	golang.org/x/sys v0.50.0
 )
 
 require (
